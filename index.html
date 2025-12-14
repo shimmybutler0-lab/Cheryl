@@ -1,0 +1,200 @@
+<!DOCTYPE html><html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>For Cheryl ❤️</title><!-- SEO & Social -->
+<meta name="description" content="ahhahahahah it's little cringe but I hope you happy with this" />
+
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@500;600&display=swap');
+
+    :root {
+        --primary:#b31657;
+        --secondary:#6f0240;
+        --accent:#e9467c;
+        --bg1:#f9e7f7;
+        --bg2:#f7d4e8;
+        --bg3:#f0c8dc;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+        margin: 0;
+        font-family: "Poppins", sans-serif;
+        background: linear-gradient(135deg, var(--bg1), var(--bg2), var(--bg3));
+        min-height: 100vh;
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    /* CARD HOME */
+    .card {
+        background: rgba(255, 255, 255, 0.65);
+        backdrop-filter: blur(16px);
+        padding: 32px;
+        border-radius: 28px;
+        width: 92%;
+        max-width: 420px;
+        text-align: center;
+        box-shadow: 0 14px 40px rgba(0,0,0,0.14);
+        animation: fadeIn 0.9s ease;
+    }
+
+    .card img {
+        width: 140px;
+        height: 140px;
+        border-radius: 50%;
+        border: 4px solid #fff;
+        object-fit: cover;
+        animation: popImage 0.9s ease;
+    }
+
+    h1 {
+        font-size: 28px;
+        color: var(--primary);
+        margin: 16px 0 6px;
+        font-family: "Playfair Display", serif;
+    }
+
+    p {
+        font-size: 14px;
+        color: var(--secondary);
+        line-height: 1.6;
+    }
+
+    button {
+        margin-top: 16px;
+        width: 100%;
+        background: linear-gradient(45deg,var(--accent), #d92063);
+        color: white;
+        border: none;
+        padding: 13px 22px;
+        border-radius: 26px;
+        font-size: 15px;
+        font-weight: 600;
+        cursor: pointer;
+        box-shadow: 0 6px 18px rgba(255,0,100,0.35);
+        transition: transform .25s ease, box-shadow .25s ease;
+    }
+
+    button:active {
+        transform: scale(0.97);
+        box-shadow: 0 4px 12px rgba(255,0,100,0.25);
+    }
+
+    /* PAGE */
+    .page {
+        display:none;
+        position:absolute;
+        inset:0;
+        padding: 18px;
+        overflow-y: auto;
+        animation: slideIn .5s ease;
+    }
+
+    .section-title {
+        text-align:center;
+        color:var(--primary);
+        font-size:26px;
+        font-family:'Playfair Display', serif;
+        margin-bottom: 8px;
+    }
+
+    /* GALERI */
+    .grid {
+        display:grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        margin-top: 18px;
+    }
+
+    .grid img {
+        width:100%;
+        aspect-ratio:1/1;
+        object-fit:cover;
+        border-radius:14px;
+        box-shadow:0 6px 16px rgba(0,0,0,.15);
+        transition: transform .3s ease;
+    }
+
+    .grid img:active { transform: scale(0.95); }
+
+    /* QUOTES */
+    .quote-box {
+        background:white;
+        padding:18px;
+        border-radius:18px;
+        margin:18px 0;
+        text-align:center;
+        font-size:16px;
+        color:var(--primary);
+        line-height:1.6;
+        box-shadow:0 8px 22px rgba(0,0,0,.15);
+    }
+
+    /* ANIMATION */
+    @keyframes fadeIn { from {opacity:0; transform:translateY(20px);} to {opacity:1; transform:none;} }
+    @keyframes fadeOut { from {opacity:1;} to {opacity:0;} }
+    @keyframes popImage { from {transform:scale(.7); opacity:0;} to {transform:scale(1); opacity:1;} }
+    @keyframes slideIn { from {opacity:0; transform:translateX(40px);} to {opacity:1; transform:none;} }
+</style>
+
+</head>
+<body><!-- HOME --><div class="card" id="home">
+    <img src="foto 1.jpg" alt="Cheryl" />
+    <h1>HAIII CHERRR</h1>
+    <p>ahahahahha maybe it's little bit cringe, but I hope you happy with this. Lucu kan fotonyaa</p><button onclick="openPage('galeri')">Our Memories</button>
+<button onclick="openPage('quotes')">Kata-Kata Mutiara</button>
+<button onclick="openPage('extra')">I hope you remember it</button>
+
+</div><!-- GALERI --><div class="page" id="galeri" style="background:#f9dce9;">
+    <h2 class="section-title">Our Memories</h2>
+    <p style="text-align:center; color:var(--secondary);">️Even kita jarang foto foto, but this is little our memories selama ini</p><div class="grid">
+    <img src="foto 2.jpg" />
+    <img src="foto 3.jpg" />
+    <img src="foto 4.jpg" />
+    <img src="foto 5.jpg" />
+</div>
+
+<button onclick="backHome()">Kembali</button>
+
+</div><!-- QUOTES --><div class="page" id="quotes" style="background:#ffeef7;">
+    <h2 class="section-title">Kata-kata Mutiara</h2><div class="quote-box">"I need you at every hour, every minute, even every second"</div>
+<div class="quote-box">"You're my home where I can feeling free"</div>
+<div class="quote-box">"I hope you're not leave me even the hardest moment"</div>
+
+<button onclick="backHome()">Kembali</button>
+
+</div><!-- EXTRA --><div class="page" id="extra" style="background:#f5d3e6;">
+    <h2 class="section-title">I hope you remember it</h2>
+    <p style="text-align:center; color:var(--secondary);">just my hooe</p><div class="quote-box" style="font-size:17px;">"Aku tau aku masih banyak kurangnya, masih sering buat salah, juga buat kamu kecewa. Aku cuma berharap kamu bisa bertahan di senang susahnya kita. Let there be no lies between us."</div>
+
+<button onclick="backHome()">Kembali</button>
+
+</div><script>
+    function openPage(id) {
+        const home = document.getElementById('home');
+        home.style.animation = 'fadeOut .4s forwards';
+        setTimeout(() => {
+            home.style.display = 'none';
+            document.getElementById(id).style.display = 'block';
+        }, 350);
+    }
+
+    function backHome() {
+        document.querySelectorAll('.page').forEach(p => {
+            p.style.animation = 'fadeOut .4s forwards';
+        });
+        setTimeout(() => {
+            document.querySelectorAll('.page').forEach(p => p.style.display = 'none');
+            const home = document.getElementById('home');
+            home.style.display = 'block';
+            home.style.animation = 'fadeIn .5s ease';
+        }, 400);
+    }
+</script></body>
+</html>
